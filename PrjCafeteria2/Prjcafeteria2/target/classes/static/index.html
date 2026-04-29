@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Café Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Café Dev </h1>
+
+
+<section>
+    <h2>Cadastrar Cliente</h2>
+
+    <input id="nomeCliente" placeholder="Nome">
+    <input id="emailCliente" placeholder="Email">
+    <button onclick="cadastrarCliente()">Cadastrar</button>
+</section>
+
+<section>
+    <h2>Cadastrar Pedido</h2>
+
+    <input id="descricaoPedido" placeholder="Descrição">
+    <input id="valorPedido" type="number" placeholder="Valor">
+    <input id="clienteId" type="number" placeholder="ID do Cliente">
+
+    <button onclick="cadastrarPedido()">Cadastrar Pedido</button>
+</section>
+
+<section>
+    <h2>Buscar Cliente por Nome</h2>
+
+    <input id="buscaNome" placeholder="Nome do cliente">
+    <button onclick="buscarCliente()">Buscar</button>
+
+    <div id="resultadoBusca"></div>
+</section>
+
+<section>
+    <h2>Listas</h2>
+    <button onclick="listarClientes()">Listar Clientes</button>
+    <button onclick="listarPedidos()">Listar Pedidos</button>
+
+    <pre id="lista"></pre>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
